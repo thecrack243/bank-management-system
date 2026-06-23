@@ -1,0 +1,99 @@
+{
+  "next_account": 100002,
+  "next_customer": 5,
+  "accounts": [
+    {
+      "account_number": "ACC100000",
+      "owner_id": "C001",
+      "balance": 1500.0,
+      "type": "SAVINGS",
+      "transactions": [
+        {
+          "timestamp": "2026-06-15 23:53:39",
+          "type": "DEPOSIT",
+          "amount": 500.0,
+          "balance_after": 1500.0
+        },
+        {
+          "timestamp": "2026-06-15 15:29:48",
+          "type": "OPENING",
+          "amount": 1000.0,
+          "balance_after": 1000.0
+        }
+      ],
+      "interest_rate": 0.025,
+      "withdrawal_limit": 6,
+      "withdrawals_this_month": 0
+    },
+    {
+      "account_number": "ACC100001",
+      "owner_id": "C001",
+      "balance": 1500.0,
+      "type": "CHECKING",
+      "transactions": [
+        {
+          "timestamp": "2026-06-15 23:53:39",
+          "type": "WITHDRAW",
+          "amount": -500.0,
+          "balance_after": 1500.0
+        },
+        {
+          "timestamp": "2026-06-15 16:15:10",
+          "type": "OPENING",
+          "amount": 2000.0,
+          "balance_after": 2000.0
+        }
+      ],
+      "overdraft_limit": 500.0,
+      "overdraft_fee": 35,
+      "monthly_fee": 12,
+      "has_overdrafted": false
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "C001",
+      "name": "Emmanuel",
+      "phone": "123456789",
+      "address": "abcdefgh",
+      "customer_type": "PERSONAL",
+      "accounts": [
+        "ACC100000",
+        "ACC100001"
+      ],
+      "national_id": "CD",
+      "dob": "1999-06-02"
+    },
+    {
+      "customer_id": "C002",
+      "name": "Hassan",
+      "phone": "413241653412",
+      "address": "sdfuhjnsdff",
+      "customer_type": "PERSONAL",
+      "accounts": [],
+      "national_id": "CDd",
+      "dob": "1999-05-05"
+    },
+    {
+      "customer_id": "C003",
+      "name": "Selim",
+      "phone": "369852147",
+      "address": "sdkjh",
+      "customer_type": "BUSINESS",
+      "accounts": [],
+      "business_name": "BG",
+      "tax_id": "2003-05-12",
+      "signers": 1
+    },
+    {
+      "customer_id": "C004",
+      "name": "Zafar",
+      "phone": "123578946",
+      "address": "sdflsjj",
+      "customer_type": "PERSONAL",
+      "accounts": [],
+      "national_id": "PK",
+      "dob": "2004-05-06"
+    }
+  ]
+}
