@@ -250,23 +250,6 @@ cd release
 
 ---
 
-## 📄 Report
-
-The complete course final report is available in [`final-report/final_report.pdf`](final-report/final_report.pdf).
-
-It covers:
-- Background and Significance
-- Literature Review
-- Research Objectives
-- Requirements Analysis
-- System Design & Architecture
-- Implementation Details
-- Testing and Results
-- **GUI Implementation**
-- Summary and Future Improvements
-
----
-
 ## 👤 Author
 
 **Ngoyi Ilunga Herve Emmanuel**
